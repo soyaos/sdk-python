@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "soyaos"
-version = "0.1.0a0"
-description = "Official Python SDK for SoyaOS — OpenAI-compatible inference client + typed control-plane client."
+version = "0.0.0.dev0"
+description = "Reserved namespace for SoyaOS — see https://soyaos.ai. Real SDK ships in 0.1.0."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }

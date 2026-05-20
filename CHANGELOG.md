@@ -8,12 +8,10 @@ The pre-release suffix follows [PEP 440](https://peps.python.org/pep-0440/).
 
 ## [Unreleased]
 
-## [0.1.0a0] — 2026-05-19
+### Planned for `0.1.0a0`
 
-### Added
-
-- Initial Python SDK scaffold, published to PyPI as `soyaos`. Built with
-  `hatchling`, linted with `ruff`, type-checked with `mypy`.
+- Initial Python SDK scaffold built with `hatchling`, linted with `ruff`,
+  type-checked with `mypy`.
 - Sync + async `SoyaOSClient` in `soyaos.openai_compat`, a typed thin
   wrapper over any OpenAI-compatible base URL.
 - `ControlClient` in `soyaos.control` targeting the SoyaOS control-plane
@@ -21,5 +19,17 @@ The pre-release suffix follows [PEP 440](https://peps.python.org/pep-0440/).
 - Zero runtime dependencies — talks HTTP over `urllib` (sync) and
   `asyncio` (async); third-party HTTP libs are optional.
 
-[Unreleased]: https://github.com/soyaos/sdk-python/compare/v0.1.0a0...HEAD
-[0.1.0a0]: https://github.com/soyaos/sdk-python/releases/tag/v0.1.0a0
+## [0.0.0.dev0] — 2026-05-20
+
+### Added
+
+- **PyPI namespace placeholder.** Reserves the `soyaos` project on PyPI so
+  the name cannot be squatted before the real SDK ships. No usable API —
+  importing the package raises nothing, but every method on the stub
+  clients raises `NotImplementedError`. See [APP-433](https://linear.app/appforges/issue/APP-433).
+- `pip install soyaos` will not resolve to this version by default: PEP 440
+  treats `0.0.0.dev0` as a development release, which `pip` ignores unless
+  `--pre` is passed. Real installs start at `0.1.0a0`.
+
+[Unreleased]: https://github.com/soyaos/sdk-python/compare/v0.0.0.dev0...HEAD
+[0.0.0.dev0]: https://github.com/soyaos/sdk-python/releases/tag/v0.0.0.dev0
