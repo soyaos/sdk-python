@@ -8,6 +8,15 @@ The pre-release suffix follows [PEP 440](https://peps.python.org/pep-0440/).
 
 ## [Unreleased]
 
+## [0.0.0.dev1] — 2026-05-21
+
+### Changed
+
+- Verification release for the rotated PyPI API token (account-scoped →
+  project-scoped @ `soyaos`). Package contents are functionally identical
+  to `0.0.0.dev0`; this version exists only to exercise the CI publish
+  path end-to-end with the new credential. See [APP-433](https://linear.app/appforges/issue/APP-433).
+
 ### Planned for `0.1.0a0`
 
 - Initial Python SDK scaffold built with `hatchling`, linted with `ruff`,
@@ -31,5 +40,6 @@ The pre-release suffix follows [PEP 440](https://peps.python.org/pep-0440/).
   treats `0.0.0.dev0` as a development release, which `pip` ignores unless
   `--pre` is passed. Real installs start at `0.1.0a0`.
 
-[Unreleased]: https://github.com/soyaos/sdk-python/compare/v0.0.0.dev0...HEAD
+[Unreleased]: https://github.com/soyaos/sdk-python/compare/v0.0.0.dev1...HEAD
+[0.0.0.dev1]: https://github.com/soyaos/sdk-python/releases/tag/v0.0.0.dev1
 [0.0.0.dev0]: https://github.com/soyaos/sdk-python/releases/tag/v0.0.0.dev0
