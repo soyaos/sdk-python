@@ -91,7 +91,8 @@ release:
 2. Commit, tag `vX.Y.Z` (must match `project.version`), and push the tag.
 3. Create a **GitHub Release** from the tag. Publishing the release triggers the
    workflow, which builds an sdist + wheel, verifies the tag/pyproject versions
-   match, and uploads to PyPI via the `PYPI_API_TOKEN` repository secret.
+   match, and uploads to PyPI via Trusted Publishing (OIDC). No long-lived PyPI
+   token is stored in the repository.
 
 The first release of this package is the placeholder `0.0.0.dev0`, published to
 reserve the `soyaos` name on PyPI (see APP-433). Real SDK releases start at

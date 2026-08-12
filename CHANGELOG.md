@@ -8,6 +8,15 @@ The pre-release suffix follows [PEP 440](https://peps.python.org/pep-0440/).
 
 ## [Unreleased]
 
+## [0.0.0.dev2] — 2026-08-12
+
+### Changed
+
+- Migrated PyPI publishing from a long-lived API token to GitHub Actions
+  Trusted Publishing (OIDC). Package behavior is unchanged; this version
+  verifies the secretless publish path end to end. See
+  [APP-1683](https://linear.app/appforges/issue/APP-1683).
+
 ## [0.0.0.dev1] — 2026-05-21
 
 ### Changed
@@ -40,6 +49,7 @@ The pre-release suffix follows [PEP 440](https://peps.python.org/pep-0440/).
   treats `0.0.0.dev0` as a development release, which `pip` ignores unless
   `--pre` is passed. Real installs start at `0.1.0a0`.
 
-[Unreleased]: https://github.com/soyaos/sdk-python/compare/v0.0.0.dev1...HEAD
+[Unreleased]: https://github.com/soyaos/sdk-python/compare/v0.0.0.dev2...HEAD
+[0.0.0.dev2]: https://github.com/soyaos/sdk-python/releases/tag/v0.0.0.dev2
 [0.0.0.dev1]: https://github.com/soyaos/sdk-python/releases/tag/v0.0.0.dev1
 [0.0.0.dev0]: https://github.com/soyaos/sdk-python/releases/tag/v0.0.0.dev0
