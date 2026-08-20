@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="SoyaOS" width="120" height="120" />
+</p>
+
 # soyaos
 
 Official **Python SDK** for [SoyaOS](https://soyaos.ai). Pure-Python, no
