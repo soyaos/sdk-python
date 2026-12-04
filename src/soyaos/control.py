@@ -1,6 +1,6 @@
 """Control-plane client.
 
-Talks to the same surface exposed by ``soyaos serve`` (and the Studio web
+Talks to the same surface exposed by ``soya start`` (and the Studio web
 UI): list Agents, manage keys, subscribe to Scope events.
 """
 

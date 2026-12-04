@@ -12,7 +12,7 @@ import soyaos
 
 
 def test_version_is_exported() -> None:
-    assert soyaos.__version__ == "0.0.0.dev2"
+    assert soyaos.__version__ == "0.0.0.dev3"
 
 
 def test_public_api_imports() -> None:
